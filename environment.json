@@ -1,0 +1,15 @@
+{
+  "session_dates_utc": ["2026-12-28", "2026-12-29"],
+  "client": "LispM on GNU Emacs 31.1, Linux",
+  "configured_route": "OrcaRouter",
+  "configured_model": "deepseek/deepseek-v4.1-flash-1214",
+  "configured_api": "OpenAI-compatible streaming Chat Completions",
+  "configured_reasoning_effort": "low",
+  "configured_max_tokens": 64000,
+  "client_condition": "output-limit",
+  "upstream_finish_reason": null,
+  "serving_backend": null,
+  "effective_sampling_parameters": null,
+  "generated_token_count": null,
+  "raw_stream_available": false
+}

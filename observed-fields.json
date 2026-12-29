@@ -1,0 +1,53 @@
+{
+  "edit_file": [
+    "new_text",
+    "old_text",
+    "path",
+    "why"
+  ],
+  "list_directory": [
+    "path"
+  ],
+  "read_file": [
+    "limit",
+    "offset",
+    "path"
+  ],
+  "recall": [
+    "query",
+    "source"
+  ],
+  "repo_stats": [
+    "paths"
+  ],
+  "run_shell": [
+    "command",
+    "timeout",
+    "why"
+  ],
+  "search_files": [
+    "path",
+    "pattern"
+  ],
+  "session_accounting": [
+    "scope",
+    "session"
+  ],
+  "session_search": [
+    "query"
+  ],
+  "task_add": [
+    "notes",
+    "title"
+  ],
+  "task_list": [],
+  "task_update": [
+    "id",
+    "state"
+  ],
+  "write_file": [
+    "content",
+    "path",
+    "why"
+  ]
+}
